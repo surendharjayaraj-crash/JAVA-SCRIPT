@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        dis=()=>{
+        var n1=document.getElementById("t1").value;
+        var n2=document.getElementById("t2").value;
+        //  var total=parseInt(n1)+parseInt(n2);
+        // var total=parseInt(n1)<parseInt(n2);
+        // var total=parseInt(n1)*(n1)+parseInt(n2)*(n2);
+        // var total=parseInt(n1)**parseInt(n2);
+        var total=parseInt(n1**2)+parseInt(n2**2)-parseInt(2*n1*n2);
+        // document.getElementById("res").innerHTML="("+n1+"<"+n2+")="+total;
+        // document.getElementById("res2").innerHTML=`(${n1}+${n2})=${total}`;
+        // document.getElementById("res").innerHTML=`${n1}<sup>2</sup>+${n2}<sup>2</sup>=${total}`
+        // document.getElementById("res").innerHTML=`${n1}<sup>${n2}</sup>=${total}`
+        document.getElementById("res").innerHTML=`${n1}<sup>2</sup> + ${n2}<sup>2</sup>-2(${n1}*${n2})=${total}`;
+
+
+        }   
+
+    show=()=>{
+        document.getElementById("res").innerHTML="Thattikondu irukkiraan....🌚"
+    }
+x
+    show1=()=>{
+        document.getElementById("res").innerHTML=""
+    }
+    </script>
+</head>
+<body>
+
+    <input type="text" id="t1" onkeydown="show()" onkeyup="show1()" placeholder="Enter no.1"> <br>
+    <input type="text" id="t2" placeholder="Enter no.2"> <br>
+    <button onclick="dis()"> Ingathan Total </button>
+    <input type="button" onclick="dis()" value="find Total">
+
+    <div id="res"> </div>
+    <div id="res2"> </div>
+    
+</body>
+</html>

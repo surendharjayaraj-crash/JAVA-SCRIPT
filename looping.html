@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        function show(){
+
+            var n1=parseInt(document.getElementById("b1").value);
+            var n2=parseInt(document.getElementById("b2").value);
+
+            // for(var s=1; s<=100;s++)
+            // for(var s=100; s>=1;s--)
+            for (var s=n1; s<=n2; s++)
+        {
+            // console.log("Surendhar Jayaraj-"+s);
+            // document.write("<br> SURENDHAR JAYARAJ"+s);
+            // document.write( s+" ")
+            if(s%2===0)
+            document.write(`<br><font color="green">${s}</font>`);
+            
+            else
+            document.write(`<br><font color="red">${s}</font>`);
+                
+        }
+        }
+
+    </script>
+</head>
+<body>
+
+    <input type="text" name="" id="b1" placeholder="Enter Starting Number"> <br>
+    <input type="text" name="" id="b2" placeholder="Enter Ending Number"> <br>
+
+    <button onclick="show()"> Click Me </button>
+    
+</body>
+</html>

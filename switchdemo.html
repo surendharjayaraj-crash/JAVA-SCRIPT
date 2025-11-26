@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        find=()=>{
+            var m1=parseInt(document.getElementById("n1").value);
+            var m2=parseInt(document.getElementById("n2").value);
+
+            var choise=parseInt(document.getElementById("choice").value);
+
+            switch(choise){
+                case 1: document.getElementById("ans").innerHTML="Addition:"+(m1+m2);
+                break;
+
+                case 2: document.getElementById("ans").innerHTML="Sub:"+(m1-m2);
+                break;
+
+                case 3: document.getElementById("ans").innerHTML="Multipication:"+(m1*m2);
+                break;
+
+                case 4: document.getElementById("ans").innerHTML="Division:"+(m1/m2);
+                break;
+
+                case 5: document.getElementById("ans").innerHTML="Addition:"+(m1%m2);
+                break;
+                
+                default: document.getElementById("ans").innerHTML="Invaid";
+                break;
+
+            }
+
+        }
+
+    </script>
+</head>
+<body>
+    <input type="text" id="n1" placeholder="Ennter no. 1"> <br>
+
+    <input type="text" id="n2" placeholder="Ennter no. 2"> <br>
+    1.Addition 2.Subtraction 3.Multi 4.Division 5.Reminder
+    <input type="text" name="" id="choice" placeholder="Enter Your Choise">
+
+    <input type="button" name="" onclick="find()" value="Result">
+
+    <div id="ans"  ></div>
+
+
+    
+</body>
+</html>
